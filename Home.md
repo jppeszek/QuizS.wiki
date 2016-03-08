@@ -14,7 +14,7 @@ The Quiz Slave unit is built around Arduino Pro Mini. It communicates
 # 5. Hardware
 ## 5.1 Schematic diagram
 ## 5.2 PCB
-![](https://lh3.googleusercontent.com/-5GSyxgBkc20/Vt2dFClguoI/AAAAAAAADG8/MzAA3KQfqEU/h120/IMG_0612.JPG)
+![Quiz slave unit PCB](https://lh3.googleusercontent.com/-5GSyxgBkc20/Vt2dFClguoI/AAAAAAAADG8/MzAA3KQfqEU/h120/IMG_0612.JPG)
 ## 5.3 Complete device
 ![](https://lh3.googleusercontent.com/-fPfetyzygFo/Vt2dIz7xq8I/AAAAAAAADHA/_iJvQjLRqjo/h120/IMG_0621.JPG)
 
